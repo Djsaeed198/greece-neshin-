@@ -1,0 +1,6 @@
+{
+  "name": "یونان‌نشین — greece-iran.ir",
+  "description": "پورتال جامع، مستقل و تخصصی راهنمای مهاجرت، اقامت، کار و زندگی ایرانیان در یونان همراه با محاسبه‌گر حقوق خالص ۱۴ ماهه، ارزیابی گلدن ویزا و تمکن مالی، راهنمای ادارات مهاجرت و نامه‌نگار رسمی یونانی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
